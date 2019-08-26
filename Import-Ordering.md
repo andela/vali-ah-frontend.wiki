@@ -1,5 +1,6 @@
 When importing, your import order should adhere to the standards laid out below:
 
+```js
 // react libraries
 import * as React from 'react';
 
@@ -12,7 +13,6 @@ import Component from './Component';
 // sagas (action creators)
 import { loadComment } from '../../actions/CommentActions';
 
-
 // helper functions
 import { getClass } from '../../helpers/getClass';
 
@@ -24,3 +24,4 @@ import { fixtures } from './fixtures';
 
 // styles
 import './styles.scss';
+```
