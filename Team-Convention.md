@@ -48,30 +48,6 @@ SENDGRID_EMAIL=
 SENDGRID_ACTIVATION_TEMPLATE=
 ```
 
-## API Response Structure
-N.B: Messages should be in `Sentence case` not `lowercase` as most people are not used to lowercased messages and this wastes review time.
-### Success
-
-```javascript
-{
-  "status": "success",
-  "data": {...} | [...],
-  "message": "Optional message"
-}
-```
-
-### Error
-
-```javascript
-{
-  "status": "error",
-  "error": {
-   message: "Error message",
-   trace: "optional trace"
-  },
-}
-```
-
 ## File imports
 Leave a new line between relative and absolute imports with absolute imports coming first e.g
 
@@ -243,3 +219,4 @@ instead.
 * All `async` functions must be in a `try/catch`. Also, use `async/await` throughout the codebase. `.then` isn't allowed.
 * The `.env` file should be updated with most recent values before each commit. I don't want to see stripped values in the `.env.example` file.
 * Codeclimate maintainability score should be taken into consideration for every PR raised. You are not allowed to ignore any file without my permission. You are also not allowed to ignore any error from Codeclimate itself. TLDR; Fix your Codeclimate warnings from your code.
+
