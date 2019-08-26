@@ -131,7 +131,7 @@ You don't need to keep typing `function` because javascript lexically captures t
 ```
 You can make this action creator even more concise. If the only statement an arrow function contains is the return statement you can wrap the curly brace that indicates the starting block and the end with parenthesis so that parser or the engine understands this as an expression rather than a block this makes your code more compact.i.e
 ```js
-  export const loadContributionsSuccess = (contributions): interfaces.IContributionsActionProps => ({
+  export const loadContributionsSuccess = (contributions) => ({
       contributions,  
       type: types.LOAD_CONTRIBUTIONS_SUCCESS
   });
