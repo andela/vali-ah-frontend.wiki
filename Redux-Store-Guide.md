@@ -44,11 +44,9 @@ The types file contains the names of the actions that we are dispatching in the 
 Usage
 
 ```js
+export const GET_XXXXXX_REQUEST = 'vali-ah-frontend/{module name}/GET_XXXXXX_REQUEST';
 export const GET_XXXXXX_SUCCESS = 'vali-ah-frontend/{module name}/GET_XXXXXX_SUCCESS';
-export type GET_XXXXXX_SUCCESS = typeof GET_XXXXXX_SUCCESS;
-
 export const GET_XXXXXX_FAILURE = 'vali-ah-frontend/{module name}/GET_XXXXXX_FAILURE';
-export type GET_XXXXXX_FAILURE = typeof GET_XXXXXX_FAILURE;
 ```
 
 ### Index
@@ -67,15 +65,15 @@ import * as types from './types';
 
 // action creators
 export const getXxxxxxSuccess = item => {
-  return { item, type: types.GET_CATEGORIES_SUCCESS };
+  return { item, type: types.GET_XXXXX_SUCCESS };
 };
 
 export const getXxxxxxFailure = () => {
-  return { type: types.GET_Xxxxxx_Failure };
+  return { type: types.GET_XXXXXX_FAILURE };
 };
 
 // reducer
-export const reducer = (state = InitialState, action) => {
+export const reducer = (state = initialState, action) => {
   switch (action.type) {
     case types.GET_XXXXXX_SUCCESS:
       return {
