@@ -2,7 +2,7 @@
 
 * It allows us to catch errors in user flows that we can't normally catch through unit tests.
 * In some cases can help catch errors from the backend (i.e an endpoint response structure may have changed).
-* It allows us to test Activo from the perspective of the user and this may expose pain points we may not have previously considered.
+* It allows us to test the application from the perspective of the user and this may expose pain points we may not have previously considered.
 * It acts as an extra layer of assurance that new changes don't break older functionality.
 * It's fun.
 
